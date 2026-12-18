@@ -1,0 +1,29 @@
+#formulario {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 8px;
+    width: 50%;
+    background-color: rgb(56, 56, 56);
+}
+
+#botao{
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    padding: 4px;
+    border-radius: 20%;
+    cursor: pointer;
+}
+
+#erro {
+    color: red;
+    font-family: monospace;
+}
+
+#sucesso {
+    color: green;
+    font-family: monospace;
+}
+
+body {
+    background-color: rgb(27, 27, 27);
+    color: white;
+}
