@@ -1,27 +1,31 @@
 <!DOCTYPE html>
-<html lang="pt">
-<head>
+<html lang="pt-BR">
+    <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-</head>
-<body>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
     <h1>Inscrição em Workshop</h1>
-
-    <form action="">
-        <p>Nome completo: <input type="text"></p>
-        <p>E-mail: <input type="email"></p>
-        <p>Telefone: <input type="text"></p>
-        <p>Nascimento: <input type="date"></p>
-        <p>Tamanho da camisa: 
-        <select name="tamanho" id="tamanho">
-            <option value="p">P</option>
-            <option value="m">M</option>
-            <option value="g">G</option>
-            <option value="gg">GG</option>
-        </select></p>
-        <p>Aceite dos termos: <input type="checkbox"></p>
-    </form>
-
-</body>
+        <form id="formulario" action="none">
+            <p>Nome completo: <input type="text" id="nomecomp"></p>
+            <p>E-mail: <input type="email" id="emailcomp"></p>
+            <p>Telefone: <input type="text"></p>
+            <p>Nascimento: <input type="date"></p>
+            <p>Tamanho da camisa: 
+            <select name="tamanho" id="tamanho">
+                <option value="p">P</option>
+                <option value="m">M</option>
+                <option value="g">G</option>
+                <option value="gg">GG</option>
+            </select></p>
+            <p>Aceite dos termos: <input type="checkbox" id="aceito"></p>
+            <input type="submit" id="botao" value="Enviar">
+            </form>
+            <!--FIM DO FORM-->
+            <p id="erro"></p>
+            <p id="sucesso"></p>
+            <script src="script.js"></script>
+    </body>
 </html>
